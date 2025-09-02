@@ -10,3 +10,4 @@ router.put('/approve/:id', protect, admin, approveKYC);
 router.put('/reject/:id', protect, admin, rejectKYC);
 
 export default router;
+git rm --cached uploads/kyc/68ac51e2e8cccb03c476caf4_1756708030515.JPG
